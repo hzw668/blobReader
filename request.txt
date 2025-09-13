@@ -1,0 +1,14 @@
+[MODE: RESEARCH]
+
+我需要了解Oracle BLOB字段的Python解析方法。让我分析一下常见的Oracle BLOB处理场景和相应的Python解决方案。
+
+Oracle BLOB字段通常包含二进制数据，如文件、图片、文档等。在Python中，我们可以使用cx_Oracle或oracledb库来连接Oracle数据库并处理BLOB数据。
+
+常见的BLOB解析场景包括：
+1. 读取BLOB内容并保存为文件
+2. 将BLOB内容转换为字符串（如果是文本数据）
+3. 处理图片BLOB数据
+4. 解析特定格式的BLOB数据
+
+基于这些分析，我将提供一个完整的Oracle BLOB处理示例。
+

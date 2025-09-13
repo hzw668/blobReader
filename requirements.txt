@@ -1,0 +1,6 @@
+# Oracle BLOB读取器依赖包
+oracledb>=1.4.0
+Pillow>=9.0.0
+
+# Ollama客户端依赖包
+requests>=2.28.0
